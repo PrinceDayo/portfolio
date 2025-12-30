@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Temidayo Obasoyen | IT Administrator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root{
+      --bg:#0d1117;
+      --card:#161b22;
+      --border:#30363d;
+      --accent:#00ff9d;
+      --accent2:#00c3ff;
+      --text:#c9d1d9;
+      --text2:#8b949e;
+      --mono:'SF Mono','Cascadia Code','Roboto Mono',monospace;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+    a{color:var(--accent);text-decoration:none}
+    ul{list-style:none}
+    h1,h2,h3{letter-spacing:.5px}
+    /* ---- particles ---- */
+    #particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1}
+    /* ---- nav ---- */
+    nav{position:fixed;top:0;width:100%;background:rgba(22,27,34,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);z-index:1000}
+    .nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.2rem}
+    .logo{font-weight:700;font-size:1.1rem;color:var(--accent)}
+    .nav ul{display:flex;gap:1.2rem;font-size:.9rem}
+    /* ---- hero ---- */
+    .hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 1rem}
+    .hero h1{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:.5rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero p{font-size:1.2rem;color:var(--text2);margin-bottom:2rem}
+    .btn{display:inline-block;padding:.7rem 1.8rem;border:2px solid var(--accent);border-radius:6px;font-weight:600;transition:.3s}
+    .btn:hover{background:var(--accent);color:var(--bg)}
+    /* ---- sections ---- */
+    section{padding:4rem 1rem;max-width:1000px;margin:auto}
+    .glass{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:2rem;backdrop-filter:blur(6px)}
+    h2{margin-bottom:1.2rem;font-size:1.5rem;position:relative;display:inline-block}
+    h2::after{content:'';position:absolute;left:0;bottom:-6px;height:3px;width:40px;background:var(--accent)}
+    /* ---- about ---- */
+    .about{display:grid;grid-template-columns:200px 1fr;gap:2rem;align-items:center}
+    .avatar{width:100%;border-radius:50%;border:3px solid var(--accent)}
+    /* ---- skills ---- */
+    .skills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+    .skills li{background:rgba(0,255,157,.12);color:var(--accent);padding:.4rem .8rem;border-radius:4px;font-size:.85rem;font-weight:500}
+    /* ---- jobs ---- */
+    .job{margin-bottom:2rem}
+    .job-head{display:flex;justify-content:space-between;flex-wrap:wrap;margin-bottom:.5rem}
+    .job-head h3{font-size:1.1rem}
+    .date{color:var(--text2);font-size:.9rem}
+    /* ---- contact ---- */
+    .contact{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1rem}
+    .contact a{background:var(--card);border:1px solid var(--border);padding:.6rem 1rem;border-radius:6px;font-size:.9rem;transition:.3s}
+    .contact a:hover{border-color:var(--accent);color:var(--accent)}
+    /* ---- footer ---- */
+    footer{text-align:center;padding:2rem 1rem;font-size:.8rem;color:var(--text2)}
+    /* ---- scroll reveal ---- */
+    .reveal{opacity:0;transform:translateY(30px);transition:.8s}
+    .reveal.active{opacity:1;transform:translateY(0)}
+    /* ---- responsive ---- */
+    @media(max-width:700px){.about{grid-template-columns:1fr;text-align:center}}
+  </style>
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <nav>
+    <div class="nav">
+      <div class="logo">Temidayo Obasoyen</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#exp">Experience</a></li>
+        <li><a href="#certs">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>IT Administrator & Cloud Security Specialist</h1>
+      <p>9+ years keeping Microsoft 365, Azure AD & endpoints secure, fast and compliant.</p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </header>
+
+  <section id="about" class="reveal">
+    <div class="glass about">
+      <img src="avatar.jpg" alt="Temidayo" class="avatar">
+      <div>
+        <h2>About Me</h2>
+        <p>Detail-oriented IT Administrator with 9+ years supporting, administering and securing enterprise IT across SaaS, Microsoft 365 and cloud platforms. Proven expertise in identity & access management, endpoint administration, PowerShell automation and incident response (L1-L3). I thrive in fast-paced organisations where uptime, security and user experience are non-negotiable.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <div class="glass">
+      <h2>Core Skills</h2>
+      <ul class="skills">
+        <li>Microsoft 365 Administration</li>
+        <li>Azure AD / Active Directory</li>
+        <li>Intune Endpoint Management</li>
+        <li>Exchange Online / Teams / SharePoint</li>
+        <li>PowerShell Automation</li>
+        <li>Security & Compliance (SC-200, SC-300)</li>
+        <li>Email Security (Defender, anti-phish)</li>
+        <li>Incident Response & ITIL</li>
+        <li>SaaS Integrations & SSO</li>
+        <li>Network Fundamentals (DNS, DHCP)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="exp" class="reveal">
+    <div class="glass">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>IT Support Specialist / IT Administrator – Ventrata</h3>
+          <span class="date">London, UK • Feb 2022 – Present</span>
+        </div>
+        <ul>
+          <li>Administer 365-services (Exchange, Teams, OneDrive) for 400+ staff across 5 offices.</li>
+          <li>Automate onboarding/offboarding with PowerShell; reduced provisioning time 60 %.</li>
+          <li>Lead security-hardening project: MFA 100 %, conditional-access policies, Defender configs.</li>
+          <li>Maintain Intune-managed endpoints (Windows/macOS) and global help-desk (Slack/Zendesk).</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Team Lead – Microsoft 365 Support – Avanade (Contract)</h3>
+          <span class="date">Remote (US) • Aug 2021 – Dec 2023</span>
+        </div>
+        <ul>
+          <li>Escalation point for Fortune-500 tenants; achieved 98 % SLA compliance.</li>
+          <li>Mentored 25 engineers, created run-books and KB articles that cut repeat tickets 30 %.</li>
+          <li>Implemented tenant-to-tenant migrations and phishing-response playbooks.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3>Technical Lead – Microsoft 365 – Tek Experts</h3>
+          <span class="date">Lagos, Nigeria • Jul 2019 – Aug 2021</span>
+        </div>
+        <ul>
+          <li>Supervised 20 L2 engineers; handled critical identity and Exchange Online incidents.</li>
+          <li>Delivered weekly tech-update sessions; improved first-call resolution by 18 %.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs" class="reveal">
+    <div class="glass">
+      <h2>Certifications</h2>
+      <ul class="skills">
+        <li>SC-200 Microsoft Security Ops Analyst</li>
+        <li>SC-300 Identity & Access Administrator</li>
+        <li>MS-500 Microsoft 365 Security Admin</li>
+        <li>SC-900 Security, Compliance & Identity</li>
+        <li>MCT – Microsoft Certified Trainer</li>
+        <li>AI-900 / DP-900 Azure Fundamentals</li>
+        <li>Oracle Cloud Infrastructure Foundations</li>
+        <li>GitHub Foundations & Copilot</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="glass">
+      <h2>Let’s Connect</h2>
+      <p>Open to full-time, contract or remote IT Administrator / Cloud Security roles.</p>
+      <div class="contact">
+        <a href="mailto:temifrank92@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/temidayo-obasoyen/" target="_blank">LinkedIn</a>
+        <a href="tel:+13464813334">+1 (346) 481-3334</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© <span id="yr"></span> Temidayo Obasoyen – Built with plain HTML & CSS.</footer>
+
+  <script>
+    /* ---- particles ---- */
+    const canvas=document.getElementById('particles'),ctx=canvas.getContext('2d');
+    let W=window.innerWidth,H=window.innerHeight;
+    canvas.width=W; canvas.height=H;
+    window.addEventListener('resize',()=>{W=canvas.width=window.innerWidth; H=canvas.height=window.innerHeight});
+    const particles=[];
+    const opts={count:80,size:1.5,speed:.3,color:'rgba(0,255,157,.6)',line:'rgba(0,255,157,.08)'};
+    class Particle{constructor(){this.x=Math.random()*W;this.y=Math.random()*H;this.vx=Math.random()*opts.speed*2-opts.speed;this.vy=Math.random()*opts.speed*2-opts.speed;}
+    update(){this.x+=this.vx;this.y+=this.vy;if(this.x<0||this.x>W)this.vx*=-1;if(this.y<0||this.y>H)this.vy*=-1;}
+    draw(){ctx.beginPath();ctx.arc(this.x,this.y,opts.size,0,Math.PI*2);ctx.fillStyle=opts.color;ctx.fill();}}
+    function init(){for(let i=0;i<opts.count;i++)particles.push(new Particle());}
+    function animate(){ctx.clearRect(0,0,W,H);particles.forEach(p=>{p.update();p.draw();});
+    /* draw lines */
+    for(let i=0;i<particles.length;i++){for(let j=i+1;j<particles.length;j++){
+    const dx=particles[i].x-particles[j].x,dy=particles[i].y-particles[j].y,dist=Math.hypot(dx,dy);
+    if(dist<120){ctx.beginPath();ctx.moveTo(particles[i].x,particles[i].y);ctx.lineTo(particles[j].x,particles[j].y);
+    ctx.strokeStyle=opts.line;ctx.stroke();}}}
+    requestAnimationFrame(animate);}
+    init(); animate();
+
+    /* ---- scroll reveal ---- */
+    const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('active');});},{threshold:.25});
+    document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+    /* ---- year ---- */
+    document.getElementById('yr').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
