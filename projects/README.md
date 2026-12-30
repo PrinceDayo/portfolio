@@ -12,3 +12,6 @@ Ten runnable offline prototypes with synthetic inputs and tests.
 - [Teams and SharePoint governance](teams-sharepoint-governance/): Flag sample collaboration spaces lacking ownership or review.
 - [Infrastructure health reporting](infrastructure-health/): Evaluate sample backup and disk capacity metrics.
 - [AI annotation quality](ai-annotation-quality/): Compare synthetic labels against a reference label.
+
+## Shared tooling
+Run `python projects/run_all.py --test` for all tests and reports. See [architecture and integration guide](ARCHITECTURE.md) for PowerShell, Graph and Azure Automation examples.

@@ -1,0 +1,22 @@
+name: Engineering labs validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m compileall -q projects
+      - run: python projects/run_all.py --test --output reports
+      - run: pwsh -NoProfile -File projects/Invoke-PortfolioReport.ps1 -OutputDirectory reports-pwsh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-engineering-reports
+          path: reports/
