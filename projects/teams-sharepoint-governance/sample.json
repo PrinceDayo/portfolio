@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "owners": 2,
+    "review_days": 10
+  },
+  {
+    "id": "sample-02",
+    "owners": 0,
+    "review_days": 180
+  }
+]

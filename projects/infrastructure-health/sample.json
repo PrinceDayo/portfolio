@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "backup_ok": true,
+    "disk_percent": 40
+  },
+  {
+    "id": "sample-02",
+    "backup_ok": false,
+    "disk_percent": 95
+  }
+]

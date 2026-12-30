@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "encrypted": true,
+    "compliant": true
+  },
+  {
+    "id": "sample-02",
+    "encrypted": false,
+    "compliant": false
+  }
+]

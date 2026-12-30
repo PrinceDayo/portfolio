@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sample-01",
+    "open": true,
+    "elapsed": 2,
+    "target": 4
+  },
+  {
+    "id": "sample-02",
+    "open": true,
+    "elapsed": 8,
+    "target": 4
+  }
+]

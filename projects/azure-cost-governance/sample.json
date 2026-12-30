@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "cost": 20,
+    "budget": 50
+  },
+  {
+    "id": "sample-02",
+    "cost": 80,
+    "budget": 50
+  }
+]

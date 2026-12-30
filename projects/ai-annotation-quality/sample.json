@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "label": "billing",
+    "reference": "billing"
+  },
+  {
+    "id": "sample-02",
+    "label": "technical",
+    "reference": "billing"
+  }
+]

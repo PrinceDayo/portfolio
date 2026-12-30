@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "domain_verified": true,
+    "licensed": true
+  },
+  {
+    "id": "sample-02",
+    "domain_verified": false,
+    "licensed": false
+  }
+]

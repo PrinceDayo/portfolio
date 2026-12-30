@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "privileged": true,
+    "inactive_days": 5
+  },
+  {
+    "id": "sample-02",
+    "privileged": true,
+    "inactive_days": 100
+  }
+]

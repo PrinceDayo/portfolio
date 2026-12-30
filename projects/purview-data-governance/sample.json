@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-01",
+    "classified": true,
+    "retention": true
+  },
+  {
+    "id": "sample-02",
+    "classified": false,
+    "retention": false
+  }
+]
